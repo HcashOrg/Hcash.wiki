@@ -3,15 +3,12 @@
 
 ## install homebrew
 
-***
-
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
 ## install addtional libraries
 
-***
 ```
 brew update
 sudo xcode-select --install
@@ -27,7 +24,6 @@ brew install libtool
 
 ## download code
 
-***
 ```
 git clone https://github.com/HcashOrg/Hcash.git --recursive
 cd ./Hcash
@@ -36,7 +32,6 @@ git submodule update --init --recursive
 
 ## building openssl
 
-***
 ```
 cd dependence/openssl1.0.2/
 ./Configure darwin64-x86_64-cc
@@ -46,7 +41,6 @@ sudo make install
 
 ## building miniupnp
 
-***
 ```
 cd ../miniupnp/miniupnpc
 cmake .
@@ -55,7 +49,6 @@ make
 
 ## building leveldb
 
-***
 ```
 cd ../../leveldb
 chmod u+x build_detect_platform
@@ -64,7 +57,6 @@ make
 
 ## building berkeleyDB
 
-***
 ```
 cd ../db-5.3.28.NC/build_unix/
 chmod u+x ../dist/configure
@@ -75,7 +67,6 @@ if build error see https://lists.freebsd.org/pipermail/freebsd-current/2012-May/
 
 ## building fc
 
-***
 ```
 cd ../../fc
 export OPENSSL_ROOT_DIR="/usr/local/ssl/"

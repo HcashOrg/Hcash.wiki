@@ -1,4 +1,4 @@
-#build on MacOS
+# build on MacOS
 
 
 ## install homebrew

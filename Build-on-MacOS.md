@@ -90,3 +90,8 @@ cmake .
 make -j3
 make
 ```
+
+if the program can't start,Rely on the otool -L hsrcore check program.
+if otool return more than two rows.
+you need to modify CMakeFiles/hsrcore.dir/link.txt.
+In this file,you need to change the full path of lleveldb to libleveldb.a and also to libcrypto.a

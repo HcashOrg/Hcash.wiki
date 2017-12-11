@@ -1,3 +1,39 @@
+Important hints:
+
+The test chain is used for the test, and the transaction will not be accepted by the future main chain and the current chain, only for testing purposes. There is no value and significance in the use of tokens.
+
+Instructions：
+
+Importing the old version of the wallet file to get the test token
+
+Import unencrypted dat:
+
+Open the console and enter:
+
+Wallet_import_hshare_private_key
+
+Enter a custom account name and press return
+
+Input Dat full path
+
+Importing the encrypted dat
+
+Wallet_import_hshare_encrypted_private_key
+
+Enter the original wallet dat password and press the return car
+
+Enter a custom account name and press return
+
+Input Dat full path
+
+
+If you have any suggestions or bug during the use, please submit to the following mailbox:
+
+Support@h.cash
+
+The Hcash team sincerely thanks you for your support.
+
+
 重要提示：
 此次公测采用测试链，其中的交易不会被将来的主链与当前链所接受，仅作为测试用途。其中代币无任何使用价值与意义。
 

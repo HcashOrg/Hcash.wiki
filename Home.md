@@ -60,7 +60,7 @@ wallet_import_hshare_encrypted_private_key  导入加密dat
 
 输入Dat 全路径
 
-API文档及智能合约相关语法文档详见：https://github.com/yusun/hcashdocument/tree/67971b1328c9ba00f48c235d3d25573f4ff16485/docs/zh/singlehtml
+API文档及智能合约相关语法文档详见：[智能合约及API语法文档](https://github.com/yusun/hcashdocument/tree/67971b1328c9ba00f48c235d3d25573f4ff16485/docs/zh/singlehtml)
 
 在使用过程中有任何建议或bug，请提交至以下邮箱：
 

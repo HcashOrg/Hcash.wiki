@@ -83,3 +83,9 @@ You can use `call_contract_offline` to execute contract offline API locally, wit
 
 `wallet_transfer_to_contract transfer-amount  system-asset-symbol  from-account-name   contract-address-to-receive-asset   gasLimit`
 
+
+
+* Docs
+
+To see the syntax of the smart contract language and how to call it, visit the URL:
+[https://github.com/yusun/hcashdocument](https://github.com/yusun/hcashdocument)
